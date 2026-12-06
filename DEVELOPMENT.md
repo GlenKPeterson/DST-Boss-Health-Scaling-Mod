@@ -5,6 +5,8 @@
 
 Apache 2.0 licensed source code: https://github.com/GlenKPeterson/DST-Boss-Health-Scaling-Mod
 
+DST Mod page on Steam: https://steamcommunity.com/sharedfiles/filedetails/?id=3851987580
+
 ## Installation
 1. Create a folder called boss-health-scaling inside your …/DontStarveTogether/mods directory.
 2. Copy the two files from the canvas into that folder.
