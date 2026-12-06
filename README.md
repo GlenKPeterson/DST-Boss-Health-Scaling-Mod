@@ -36,10 +36,8 @@ Each segment of bar represent 2,500 HP (rounded up).
 |:---|---:|:---|
 | Misery Toadstool | 99,999 | `████████████████████████████████████████` |
 | Toadstool | 52,500 | `█████████████████████` |
-| Infernal Swineclops (Forge) | 42,500 | `█████████████████` |
 | Klaus (enraged, both phases) | 41,160 | `█████████████████` |
 | Celestial Champion (all phases) | 37,000 | `███████████████` |
-| Grand Forge Boarrior (Forge) | 34,000 | `██████████████` |
 | Dragonfly | 27,500 | `███████████` |
 | Bee Queen | 22,500 | `█████████` |
 | Enlightened W.A.R.B.O.T. | 22,500 | `█████████` |

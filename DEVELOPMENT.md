@@ -8,11 +8,7 @@ Apache 2.0 licensed source code: https://github.com/GlenKPeterson/DST-Boss-Healt
 DST Mod page on Steam: https://steamcommunity.com/sharedfiles/filedetails/?id=3851987580
 
 ## Installation
-1. Create a folder called boss-health-scaling inside your …/DontStarveTogether/mods directory.
-2. Copy the two files from the canvas into that folder.
-3. Launch DST, open Mods → Client Mods, enable max_boss_health, and start any world.
-
-On Linux that looks like (from the root directory of this project):
+From the root directory of this project:
 ```bash
 rm -rf ~/.steam/steam/steamapps/common/Don\'t\ Starve\ Together/mods/boss-health-scaling
 mkdir -p ~/.steam/steam/steamapps/common/Don\'t\ Starve\ Together/mods/boss-health-scaling/images
@@ -70,6 +66,3 @@ local mobs = config[1].mobData
 printRecursive(mobs, "", {})
 print("----- end >>> boss-health-scaling test <<<")
 ```
-
-
-## To Do:
