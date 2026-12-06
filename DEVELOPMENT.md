@@ -1,5 +1,7 @@
 # Development
-[DST Boss Health Scaling Mod](README.md)
+* [DST Boss Health Scaling Mod](README.md)
+* [CHANGELOG.md](CHANGELOG.md)
+* [LICENSE.md](LICENSE.md)
 
 ## Installation
 1. Create a folder called boss-health-scaling inside your …/DontStarveTogether/mods directory.

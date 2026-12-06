@@ -23,6 +23,7 @@ Its DPS is 136, so lasts for 50 real-world seconds of attacking time.
 ## Development
 * [DEVELOPMENT.md](DEVELOPMENT.md)
 * [CHANGELOG.md](CHANGELOG.md)
+* [LICENSE.md](LICENSE.md)
 
 ## DST Health Default Values:
 # Don't Starve Together — Boss Health

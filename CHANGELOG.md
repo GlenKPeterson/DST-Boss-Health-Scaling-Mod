@@ -1,5 +1,8 @@
 # Change Log
-[DST Boss Health Scaling Mod](README.md)
+* [DST Boss Health Scaling Mod](README.md)
+* [DEVELOPMENT.md](DEVELOPMENT.md)
+* [LICENSE.md](LICENSE.md)
+
 
 ## Version 0.0.2: 2026-12-06 11:16
  - Removed some unused code
