@@ -1,7 +1,7 @@
 name = "Boss Health Scaling"
 description = "Automatically scales boss health according to the number of active players (up to 6). " ..
         "A redesign of Automatic Health Adjust by Serpens.  Do not enable them both in the same world! " ..
-        "Source code to be made available on Github."
+        "Apache 2.0 licensed source code: https://github.com/GlenKPeterson/DST-Boss-Health-Scaling-Mod"
 author = "Uncrushed"
 forumthread = ""
 

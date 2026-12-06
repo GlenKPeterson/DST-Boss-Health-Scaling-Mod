@@ -1,18 +1,21 @@
 # DST Boss Health Scaling Mod
-
-Automatically scales boss health in Don't Starve Together according to the number of active players.
+## Overview
+Automatically scales boss health in [Don't Starve Together](https://www.klei.com/games/dont-starve-together)
+according to the number of active players.
 Configure maximum solo boss health, with health scaling up to vanilla DST values at six players.
 Health is automatically adjusted as players leave and join.
 
 Cave and Overworld player counts are separate.
 If one player is in cave and one in Overworld, both worlds will have health values for 1 player.
 
-This is redesign of Serp's Automatic Health Adjust Mod:
-https://steamcommunity.com/sharedfiles/filedetails/?id=764204839
+Apache 2.0 licensed source code: https://github.com/GlenKPeterson/DST-Boss-Health-Scaling-Mod
+
+This is redesign of
+[Serp's Automatic Health Adjust Mod](https://steamcommunity.com/sharedfiles/filedetails/?id=764204839).
 
 DO NOT USE WITH OTHER MOB HEALTH-ADJUST MODS!
 
-## Special case for crabking(-claws):
+### Special case for crabking(-claws):
 If a player joins/leaves during a fight against crab king, his health won't change.
 If you want to update his health according to new number of players, you have to leave and activate him again.
 
@@ -26,11 +29,8 @@ Its DPS is 136, so lasts for 50 real-world seconds of attacking time.
 * [LICENSE.md](LICENSE.md)
 
 ## DST Health Default Values:
-# Don't Starve Together — Boss Health
-
 Health values are default DST values, sorted from highest to lowest.
-
-Bars represent approximately 2,500 HP each (rounded up).
+Each segment of bar represent 2,500 HP (rounded up).
 
 | Creature | Health | Relative HP |
 |:---|---:|:---|
@@ -79,13 +79,8 @@ Bars represent approximately 2,500 HP each (rounded up).
 | Slurtle | 1,200 | `█` |
 | Beefalo (comparison) | 1,000 | `█` |
 
-## Notes
-
 - Klaus normal health: 10,000 + 5,000 across two phases.
 - Klaus enraged health: 27,440 + 13,720 across two phases.
 - Celestial Champion health is the sum of its three phases.
 - Twins of Terror have 10,000 HP each.
 - Treeguard health varies by size.
-- Ancient Guard Tower health is per tower.
-- Forge bosses are event-exclusive.
-- Beefalo is included as a non-boss comparison.
