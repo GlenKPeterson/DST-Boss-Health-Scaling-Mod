@@ -4,7 +4,7 @@
 * [LICENSE.md](LICENSE.md)
 
 
-## Version 0.0.2: 2026-12-08 08:33
+## Version 0.0.3: 2026-12-08 11:26
 - Made mod write version number to the logs on load
 - Updated comments and descriptive text
 

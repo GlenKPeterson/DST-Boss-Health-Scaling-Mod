@@ -1,9 +1,23 @@
 name = "Boss Health Scaling"
 version = "0.0.3"
-description = "Automatically scales boss health according to the number of active players (up to 6). " ..
-        "A redesign of 'Automatic Health Adjust' by Serp.  Do not enable them both in the same world!\n\n" ..
+-- Has to fit in appropriate rectangle on mod config screen.
+description = "Caps solo boss health, leaving weaker mobs unchanged. " ..
+        "Automatically scales linearly to default DST health at 6 players. " ..
+        "Misery Toadstool and Enraged Klaus get twice the selected cap.\n" ..
+        "\n" ..
+        "Available caps (with representative bosses):\n" ..
+        " - 3K Medium Treeguard\n" ..
+        " - 4K Deerclops (mod default)\n" ..
+        " - 5K Eye of Terror\n" ..
+        " - 6K Moose/Goose\n" ..
+        " - 8K Frostjaw\n" ..
+        " - 10K Ancient Guardian\n" ..
+        " - 22.5K Bee Queen\n" ..
+        "\n" ..
+        "A redesign of \"Automatic Health Adjust\" by Serp.\n" ..
+        "Do not enable both in the same world!\n" ..
         "Version: " .. version .. "\n" ..
-        "https://github.com/GlenKPeterson/DST-Boss-Health-Scaling-Mod"
+        "github.com/GlenKPeterson/DST-Boss-Health-Scaling-Mod"
 author = "Uncrushed"
 forumthread = ""
 
@@ -25,9 +39,9 @@ configuration_options = {
     {
         name = "boss-health-scaling",
         label = "Maximum Boss Health",
-        hover = "Sets the maximum health for bosses with one player. " ..
-                "Health scales linearly with additional players, reaching default DST health at 6 players.\n\n" ..
-                "Note: Misery Toadstool and Enraged Klaus get 2x the selected maximum health.",
+        -- 148 character maximum
+        hover = "Caps solo boss health. Automatically scales linearly to default DST health at 6 players. " ..
+                "Misery Toadstool and Enraged Klaus get twice the selected cap.",
         options = {
             {description = "3K Med Treeguard", data = 3000},
             {description = "4K Deerclops", data = 4000},
