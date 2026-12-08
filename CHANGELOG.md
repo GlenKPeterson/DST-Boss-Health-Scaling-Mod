@@ -3,6 +3,8 @@
 * [DEVELOPMENT.md](DEVELOPMENT.md)
 * [LICENSE.md](LICENSE.md)
 
+## Version 0.0.4: 2026-12-08 12:52
+- Just wording tweaks to fit better on configuration screens.
 
 ## Version 0.0.3: 2026-12-08 11:26
 - Made mod write version number to the logs on load

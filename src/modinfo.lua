@@ -1,5 +1,5 @@
 name = "Boss Health Scaling"
-version = "0.0.3"
+version = "0.0.4"
 -- Has to fit in appropriate rectangle on mod config screen.
 description = "Caps solo boss health, leaving weaker mobs unchanged. " ..
         "Automatically scales linearly to default DST health at 6 players. " ..
