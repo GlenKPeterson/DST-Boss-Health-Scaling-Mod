@@ -19,10 +19,6 @@ DO NOT USE WITH OTHER MOB HEALTH-ADJUST MODS!
 If a player joins/leaves during a fight against crab king, his health won't change.
 If you want to update his health according to new number of players, you have to leave and activate him again.
 
-## Comparisons
-A Darksword does 68 points of damage and has 100 hit durability, so can deal 6,800 hp of damage total.
-Its DPS is 136, so lasts for 50 real-world seconds of attacking time.
-
 ## Development
 * [DEVELOPMENT.md](DEVELOPMENT.md)
 * [CHANGELOG.md](CHANGELOG.md)
@@ -82,3 +78,8 @@ Each segment of bar represent 2,500 HP (rounded up).
 - Celestial Champion health is the sum of its three phases.
 - Twins of Terror have 10,000 HP each.
 - Treeguard health varies by size.
+
+For comparison, a Darksword does 68 points of damage and has 100 hit durability.
+It can deal 6,800 hp of damage total.
+Its DPS is 136, so lasts for 50 real-world seconds of attacking time.
+Every 7K health is about a minute of attacking time with an unmodified Darksword.

@@ -4,6 +4,10 @@
 * [LICENSE.md](LICENSE.md)
 
 
+## Version 0.0.2: 2026-12-08 08:33
+- Made mod write version number to the logs on load
+- Updated comments and descriptive text
+
 ## Version 0.0.2: 2026-12-06 11:16
  - Removed some unused code
  - Updated the image icon

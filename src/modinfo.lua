@@ -1,11 +1,12 @@
 name = "Boss Health Scaling"
+version = "0.0.3"
 description = "Automatically scales boss health according to the number of active players (up to 6). " ..
-        "A redesign of Automatic Health Adjust by Serpens.  Do not enable them both in the same world! " ..
-        "Apache 2.0 licensed source code: https://github.com/GlenKPeterson/DST-Boss-Health-Scaling-Mod"
+        "A redesign of 'Automatic Health Adjust' by Serp.  Do not enable them both in the same world!\n\n" ..
+        "Version: " .. version .. "\n" ..
+        "https://github.com/GlenKPeterson/DST-Boss-Health-Scaling-Mod"
 author = "Uncrushed"
 forumthread = ""
 
-version = "0.0.2"
 api_version = 10
 
 dst_compatible = true
@@ -23,10 +24,10 @@ server_filter_tags = {
 configuration_options = {
     {
         name = "boss-health-scaling",
-        label = "Solo Maximum Boss Health",
-        hover = "Sets the maximum health for most bosses with one player. " ..
+        label = "Maximum Boss Health",
+        hover = "Sets the maximum health for bosses with one player. " ..
                 "Health scales linearly with additional players, reaching default DST health at 6 players.\n\n" ..
-                "Note: Misery Toadstool and Enraged Klaus will double this value.",
+                "Note: Misery Toadstool and Enraged Klaus get 2x the selected maximum health.",
         options = {
             {description = "3K Med Treeguard", data = 3000},
             {description = "4K Deerclops", data = 4000},

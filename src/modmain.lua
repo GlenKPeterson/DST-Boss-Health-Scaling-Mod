@@ -4,6 +4,8 @@ end
 
 local dstTuning = GLOBAL.TUNING
 
+print("[boss-health-scaling] Version: " .. modinfo.version)
+
 -- If another Automatic Health Adjust mod loads first, we'll detect it and log an error.
 -- If our mod loads first, the original mod might subsequently initialize AUTOHEALTHMOD and start modifying health too.
 -- We could investigate checking DST's enabled-mod list also/instead,
@@ -321,8 +323,6 @@ local function DoHealthChange(_, _, testNumPlayers)
     end
 
     numPlayers = math.max(1, math.min(maxPlayersForScaling, numPlayers))
-
-    print("[boss-health-scaling] config data:" .. GetModConfigData("boss-health-scaling"))
 
     local maxBossHealth = GetModConfigData("boss-health-scaling") or defaultMaxBossHealth
     maxBossHealth = math.max(minimumAffectedHealth, maxBossHealth)
